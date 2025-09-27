@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Tailwind Website</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="font-sans bg-gray-50 text-gray-800">
+
+  <!-- Navbar -->
+  <nav class="bg-emerald-700 text-white p-4">
+    <div class="container mx-auto flex justify-between items-center">
+      <h1 class="text-xl font-bold tracking-wide">My Website</h1>
+      <ul class="flex space-x-4">
+        <li><a href="#about" class="hover:text-gray-200">About</a></li>
+        <li><a href="#services" class="hover:text-gray-200">Services</a></li>
+        <li><a href="#contact" class="hover:text-gray-200">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <header class="bg-emerald-600 text-white text-center py-20">
+    <h2 class="text-3xl md:text-4xl font-bold">Welcome to My Website</h2>
+    <p class="mt-4 text-lg">Made with Tailwind CSS and my own design choices</p>
+    <a href="#about" class="mt-6 inline-block bg-white text-emerald-700 px-6 py-2 rounded shadow hover:bg-gray-100">Get Started</a>
+  </header>
+
+  <!-- About -->
+  <section id="about" class="py-12 px-6 md:px-20">
+    <h3 class="text-2xl font-semibold text-center mb-4">About Me</h3>
+    <p class="text-center max-w-2xl mx-auto leading-relaxed">
+      Hi, my name is bangaly, I built this website using Tailwind CSS. The layout is simple, mobile-friendly, and easy to maintain. 
+      I customized the colors and spacing to make it my own.
+    </p>
+  </section>
+
+  <!-- Services -->
+  <section id="services" class="bg-gray-100 py-12 px-6 md:px-20">
+    <h3 class="text-2xl font-semibold text-center mb-10">What I Do</h3>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+      <div class="p-6 bg-white shadow rounded hover:shadow-md transition">
+        <h4 class="text-xl font-bold mb-2 text-emerald-700">Web Design</h4>
+        <p>Responsive layouts with modern frameworks.</p>
+      </div>
+      <div class="p-6 bg-white shadow rounded hover:shadow-md transition">
+        <h4 class="text-xl font-bold mb-2 text-emerald-700">Development</h4>
+        <p>Clean, maintainable, and simple code.</p>
+      </div>
+      <div class="p-6 bg-white shadow rounded hover:shadow-md transition">
+        <h4 class="text-xl font-bold mb-2 text-emerald-700">Customization</h4>
+        <p>Easy to tweak colors, spacing, and layout.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="py-12 px-6 md:px-20">
+    <h3 class="text-2xl font-semibold text-center mb-6">Get in Touch</h3>
+    <form class="max-w-md mx-auto space-y-4">
+      <input type="text" placeholder="Your Name" class="w-full border p-2 rounded">
+      <input type="email" placeholder="Your Email" class="w-full border p-2 rounded">
+      <textarea placeholder="Your Message" rows="4" class="w-full border p-2 rounded"></textarea>
+      <button class="bg-emerald-600 text-white px-6 py-2 rounded hover:bg-emerald-700">Send</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-emerald-700 text-white text-center py-4">
+    <p>© 2025 Built by <strong>Your Name</strong></p>
+  </footer>
+
+</body>
+</html>
